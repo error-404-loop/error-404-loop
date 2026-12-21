@@ -10,6 +10,7 @@ learning in public — one small project at a time.
 - ⚙️ Learning automation — PowerShell, Power Automate, and beyond
 - 🤖 AI tools: Copilot, Muse, ChatGPT, Grok
 - 🐴 Denver Broncos fan
+- 🌐 error404loop.com
 
 Currently: learning Git properly and versioning the scripts
 I used to keep as `script_final_v2_REAL.ps1`.
