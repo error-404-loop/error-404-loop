@@ -5,7 +5,9 @@
 Sysadmin working in the Microsoft stack, building AI skills and
 learning in public — one small project at a time.
 
-- 🔧 Microsoft 365, PowerShell, and automation
+- 🔧 Microsoft 365 Government (GCC), Entra ID & Microsoft Purview
+- 💬 Microsoft Teams administration
+- ⚙️ Learning automation — PowerShell, Power Automate, and beyond
 - 🤖 AI tools: Copilot, Muse, ChatGPT, Grok
 - 🐴 Denver Broncos fan
 
